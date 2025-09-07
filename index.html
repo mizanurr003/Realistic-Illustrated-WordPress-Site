@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio - Professional WordPress Development</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#8B5CF6'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'pacifico': ['Pacifico', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=modern%20creative%20workspace%20with%20floating%20digital%20elements%2C%20realistic%203D%20rendered%20scene%20with%20soft%20lighting%2C%20clean%20minimalist%20environment%2C%20professional%20studio%20setting%20with%20geometric%20shapes%20and%20abstract%20forms%2C%20contemporary%20design%20aesthetic%2C%20high-end%20visualization%20with%20depth%20of%20field%2C%20premium%20quality%20rendering%20with%20sophisticated%20atmosphere&width=1920&height=1080&seq=hero-main&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white/95 backdrop-blur-sm border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="font-pacifico text-2xl text-primary">logo</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors font-medium">About Us</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors font-medium">Services</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+                </div>
+                <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-600 transition-colors font-medium whitespace-nowrap">
+                    Get Started
+                </button>
+                <button class="md:hidden w-8 h-8 flex items-center justify-center" id="mobile-menu-btn">
+                    <i class="ri-menu-line text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <div class="md:hidden bg-white border-t border-gray-100 hidden" id="mobile-menu">
+            <div class="px-6 py-4 space-y-3">
+                <a href="#home" class="block text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+                <a href="#about" class="block text-gray-700 hover:text-primary transition-colors font-medium">About Us</a>
+                <a href="#services" class="block text-gray-700 hover:text-primary transition-colors font-medium">Services</a>
+                <a href="#contact" class="block text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg relative min-h-screen flex items-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-transparent"></div>
+        <div class="relative w-full max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="max-w-2xl">
+                <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                    Custom WordPress Development with
+                    <span class="text-primary">Stunning Visuals</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                    We create cloud-ready WordPress themes featuring high-quality realistic illustrations. Professional development meets artistic excellence for your digital presence.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-600 transition-colors font-semibold whitespace-nowrap">
+                        Start Your Project
+                    </button>
+                    <button class="border-2 border-gray-300 text-gray-700 px-8 py-4 !rounded-button hover:border-primary hover:text-primary transition-colors font-semibold whitespace-nowrap">
+                        View Portfolio
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Expertise</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive WordPress solutions designed for modern businesses with cloud-first architecture
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-code-s-slash-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Custom Theme Development</h3>
+                    <p class="text-gray-600 mb-6">
+                        Bespoke WordPress themes built with clean, modular code architecture. Gutenberg-compatible and future-proof for easy expansion.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> Responsive Design
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> Gutenberg Compatible
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> SEO Optimized
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-palette-line text-2xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Realistic Illustrations</h3>
+                    <p class="text-gray-600 mb-6">
+                        High-quality, consistent illustration work that creates a cohesive visual identity across your entire website experience.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> Original Artwork
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> Consistent Style
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> Web Optimized
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-cloud-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Cloud Infrastructure</h3>
+                    <p class="text-gray-600 mb-6">
+                        S3-compatible asset management, CI/CD pipeline integration, and environment-ready configurations for seamless deployment.
+                    </p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> S3 Asset Storage
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> Git-based CI/CD
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ri-check-line text-green-500 mr-2"></i> Caching Optimization
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                        Crafting Digital Experiences with
+                        <span class="text-primary">Artistic Excellence</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        We specialize in creating WordPress websites that seamlessly blend technical expertise with stunning visual design. Our approach combines clean, scalable code with high-quality realistic illustrations to deliver websites that perform beautifully and look
+                        exceptional.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Every project is built with cloud-first architecture, ensuring your website can scale effortlessly and integrate smoothly with modern deployment workflows. From concept to launch, we deliver comprehensive solutions that grow with your business.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <div class="text-3xl font-bold text-primary mb-2">150+</div>
+                            <div class="text-gray-600">Projects Completed</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-primary mb-2">98%</div>
+                            <div class="text-gray-600">Client Satisfaction</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-primary mb-2">5+</div>
+                            <div class="text-gray-600">Years Experience</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-primary mb-2">24/7</div>
+                            <div class="text-gray-600">Support Available</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://readdy.ai/api/search-image?query=professional%20creative%20team%20working%20on%20digital%20design%20projects%20in%20modern%20studio%20environment%2C%20realistic%20photography%20style%20with%20natural%20lighting%2C%20collaborative%20workspace%20with%20multiple%20screens%20and%20design%20tools%2C%20contemporary%20office%20setting%20with%20creative%20professionals%2C%20high-quality%20business%20photography%20with%20depth%20and%20professional%20atmosphere&width=600&height=700&seq=about-team&orientation=portrait"
+                        alt="Creative team at work" class="rounded-xl shadow-lg object-cover w-full h-96 lg:h-full">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="ri-award-line text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Award Winning</div>
+                                <div class="text-sm text-gray-600">Design Excellence</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Development Process</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    A streamlined approach that ensures quality, efficiency, and exceptional results
+                </p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-white font-bold text-xl">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Discovery & Planning</h3>
+                    <p class="text-gray-600">
+                        We analyze your requirements, define the visual style, and create a comprehensive project roadmap with clear deliverables.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-white font-bold text-xl">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Design & Illustration</h3>
+                    <p class="text-gray-600">
+                        Our artists create custom illustrations while developers build the theme foundation, ensuring perfect integration from the start.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-white font-bold text-xl">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Development & Testing</h3>
+                    <p class="text-gray-600">
+                        Clean code implementation with cloud infrastructure setup, thorough testing across devices and performance optimization.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-white font-bold text-xl">4</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-4">Launch & Support</h3>
+                    <p class="text-gray-600">
+                        Seamless deployment with comprehensive documentation and ongoing support to ensure your website performs flawlessly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                        Ready to Transform Your
+                        <span class="text-primary">Digital Presence?</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Let's discuss your project and create something extraordinary together. We're here to bring your vision to life with technical excellence and artistic flair.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="ri-mail-line text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Email Us</div>
+                                <div class="text-gray-600">hello@creativestudio.com</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="ri-phone-line text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Call Us</div>
+                                <div class="text-gray-600">+1 (555) 123-4567</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                                <i class="ri-map-pin-line text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Visit Us</div>
+                                <div class="text-gray-600">123 Creative Street, Design District, NY 10001</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <div class="text-sm font-semibold text-gray-900 mb-3">Follow Us</div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-twitter-line"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-linkedin-line"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-dribbble-line"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-github-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-900 mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors" placeholder="John">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-900 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors" placeholder="Smith">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors" placeholder="john@company.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Project Type</label>
+                            <div class="relative">
+                                <button type="button" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-left bg-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors flex items-center justify-between" id="project-type-btn">
+                                    <span class="text-gray-500">Select project type</span>
+                                    <i class="ri-arrow-down-s-line text-gray-400"></i>
+                                </button>
+                                <div class="absolute top-full left-0 right-0 bg-white border border-gray-200 rounded-lg mt-1 shadow-lg hidden z-10" id="project-type-dropdown">
+                                    <div class="py-2">
+                                        <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 transition-colors" data-value="custom-theme">Custom Theme Development</button>
+                                        <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 transition-colors" data-value="illustration">Illustration Work</button>
+                                        <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 transition-colors" data-value="full-project">Complete Project</button>
+                                        <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 transition-colors" data-value="consultation">Consultation</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-900 mb-2">Project Details</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors resize-none" placeholder="Tell us about your project requirements, timeline, and any specific features you need..."></textarea>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="relative mt-1">
+                                <input type="checkbox" id="privacy-policy" class="sr-only">
+                                <div class="w-5 h-5 border-2 border-gray-300 rounded bg-white cursor-pointer flex items-center justify-center checkbox-custom">
+                                    <i class="ri-check-line text-white text-sm hidden"></i>
+                                </div>
+                            </div>
+                            <label for="privacy-policy" class="text-sm text-gray-600 cursor-pointer">
+                                I agree to the <a href="#" class="text-primary hover:underline">Privacy Policy</a> and 
+                                <a href="#" class="text-primary hover:underline">Terms of Service</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-4 !rounded-button hover:bg-blue-600 transition-colors font-semibold whitespace-nowrap">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="font-pacifico text-2xl text-primary mb-6">logo</div>
+                    <p class="text-gray-400 mb-6">
+                        Creating exceptional WordPress experiences with stunning visuals and cloud-ready architecture.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-dribbble-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-github-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-6">Services</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">WordPress Development</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Custom Illustrations</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cloud Infrastructure</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Theme Customization</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-6">Company</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-6">Resources</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Documentation</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Support Center</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between">
+                <p class="text-gray-400 text-sm">
+                    © 2025 Creative Studio. All rights reserved.
+                </p>
+                <div class="flex items-center space-x-6 mt-4 md:mt-0">
+                    <div class="flex items-center space-x-2 text-gray-400 text-sm">
+                        <i class="ri-shield-check-line"></i>
+                        <span>SSL Secured</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-gray-400 text-sm">
+                        <i class="ri-cloud-line"></i>
+                        <span>Cloud Ready</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu-toggle">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="project-type-dropdown">
+        document.addEventListener('DOMContentLoaded', function() { const projectTypeBtn = document.getElementById('project-type-btn'); const projectTypeDropdown = document.getElementById('project-type-dropdown'); const dropdownOptions = projectTypeDropdown.querySelectorAll('[data-value]');
+        projectTypeBtn.addEventListener('click', function() { projectTypeDropdown.classList.toggle('hidden'); }); dropdownOptions.forEach(option => { option.addEventListener('click', function() { const value = this.getAttribute('data-value'); const text
+        = this.textContent; projectTypeBtn.querySelector('span').textContent = text; projectTypeDropdown.classList.add('hidden'); }); }); document.addEventListener('click', function(e) { if (!projectTypeBtn.contains(e.target) && !projectTypeDropdown.contains(e.target))
+        { projectTypeDropdown.classList.add('hidden'); } }); });
+    </script>
+
+    <script id="custom-checkbox">
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkbox = document.getElementById('privacy-policy');
+            const checkboxCustom = document.querySelector('.checkbox-custom');
+            const checkIcon = checkboxCustom.querySelector('i');
+
+            checkboxCustom.addEventListener('click', function() {
+                checkbox.checked = !checkbox.checked;
+                if (checkbox.checked) {
+                    checkboxCustom.classList.add('bg-primary', 'border-primary');
+                    checkboxCustom.classList.remove('border-gray-300');
+                    checkIcon.classList.remove('hidden');
+                } else {
+                    checkboxCustom.classList.remove('bg-primary', 'border-primary');
+                    checkboxCustom.classList.add('border-gray-300');
+                    checkIcon.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+
+    <script id="smooth-scrolling">
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+
+                    if (targetSection) {
+                        const offsetTop = targetSection.offsetTop - 64;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
